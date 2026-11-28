@@ -19,35 +19,53 @@ The project retrieves information from the RFFM website and displays it directly
 
 It currently includes two widgets:
 
+
 ## ⚽ Widgets
 
 ### 1. Standings Widget
 
-Displays the team's current position in the league table, including:
+Displays the team's current position in the league table.
 
-- League position
-- Points
-- Matches played
-- Wins
-- Draws
-- Losses
-- Current matchday
-
-<!-- Add standings widget screenshot here -->
-
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <strong>Features</strong>
+      <ul>
+        <li>League position</li>
+        <li>Points</li>
+        <li>Matches played</li>
+        <li>Wins, draws and losses</li>
+        <li>Current matchday</li>
+      </ul>
+    </td>
+    <td width="45%" align="center">
+      <img src="standings-widget.jpeg" width="270" alt="Standings Widget">
+    </td>
+  </tr>
+</table>
 
 ### 2. Fixtures & Results Widget
 
-Displays the team's recent and upcoming matches, including:
+Displays the team's recent and upcoming matches.
 
-- Matchday
-- Home or away status
-- Opponent
-- Match date and time
-- Match results
-- Goal scorers, when available
-
-<!-- Add fixtures widget screenshot here -->
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <strong>Features</strong>
+      <ul>
+        <li>Matchday</li>
+        <li>Home or away status</li>
+        <li>Opponent</li>
+        <li>Match date and time</li>
+        <li>Match results</li>
+        <li>Goal scorers, when available</li>
+      </ul>
+    </td>
+    <td width="45%" align="center">
+      <img src="fixtures-widget.jpeg" width="450" alt="Fixtures & Results Widget">
+    </td>
+  </tr>
+</table>
 
 ---
 
